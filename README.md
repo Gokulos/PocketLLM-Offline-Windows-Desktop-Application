@@ -42,8 +42,8 @@ Because the inference engine runs strictly in 4-bit CUDA mode (CPU fallback is d
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/yourusername/AmpleFlow.git
-   cd AmpleFlow
+   git clone https://github.com/Gokulos/PocketLLM-Offline-Windows-Desktop-Application.git
+   cd Code
    ```
 
 2. **Create and activate a virtual environment:**
@@ -56,7 +56,7 @@ Because the inference engine runs strictly in 4-bit CUDA mode (CPU fallback is d
    ```
 
 3. **Install PyTorch with CUDA support:**
-   Install the version of PyTorch matching your system's CUDA version from [pytorch.org](https://pytorch.org/get-started/locally/). For example, for CUDA 12.1:
+   Install PyTorch from [pytorch.org](https://pytorch.org/get-started/locally/).
    ```bash
    pip install torch --index-url https://download.pytorch.org/whl/cu121
    ```
@@ -114,4 +114,4 @@ If you want to retrain or customize the LoRA weights before running the GUI:
 
 * **Base Model (`Mistral-7B-v0.1`):** Licensed under the [Apache 2.0 License](https://www.apache.org/licenses/LICENSE-2.0).
 * **Training Dataset (`OpenHermes-2.5`):** Built from permissive open-source datasets; subject to respective upstream dataset terms.
-* **LoRA Adapter Weights:** Owned and controlled by the derivative creator.
+* **LoRA Adapter Weights:** No Restrictions.
