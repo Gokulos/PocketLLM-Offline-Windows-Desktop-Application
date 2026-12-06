@@ -34,8 +34,6 @@ Because the inference engine runs strictly in 4-bit CUDA mode (CPU fallback is d
 ├── app.py                  # Main desktop application (Setup Wizard + Chat & Settings UI)
 ├── Train.py                # QLoRA fine-tuning script using TRL's SFTTrainer
 ├── my-mistral-chatbot/     # Directory containing your trained LoRA adapter weights
-└── .Icons/
-    └── 1.png               # Optional application logo displayed in the setup & sidebar
 ```
 
 ---
